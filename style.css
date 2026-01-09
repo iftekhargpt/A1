@@ -243,10 +243,8 @@ body {
     margin-top: 20px;
 }
 
-/* --- FOOTER --- */
 .footer {
     background-color: #02101f;
-    /* Dark Navy Blue */
     color: white;
     padding: 60px 0 20px 0;
 }
@@ -254,33 +252,42 @@ body {
 .footer-top {
     display: flex;
     justify-content: space-between;
-    align-items: center;
+    align-items: flex-start;
     padding-bottom: 40px;
     border-bottom: 1px solid #333;
 }
 
-/* This aligns the text "Social Links" with the icons */
-.socials {
-    display: flex;
-    align-items: center;
+.footer-right {
+    text-align: right;
+}
+
+.social-text {
     font-weight: bold;
+    margin-bottom: 15px;
     color: white;
 }
 
-/* This makes the icons look like round buttons */
-.social-icon {
-    width: 32px;
-    /* Fixed size */
-    height: 32px;
+.icon-row {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+
+.link-box {
+    margin-left: 15px;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.round-icon {
+    width: 40px;
+    height: 40px;
     background-color: white;
-    /* White background */
     border-radius: 50%;
-    /* Makes it a perfect circle */
-    padding: 8px;
-    /* Space inside the circle */
-    margin-left: 10px;
-    /* Space between buttons */
+    padding: 10px;
     cursor: pointer;
+    border: none;
+    vertical-align: middle;
 }
 
 .copyright {
