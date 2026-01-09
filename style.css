@@ -9,7 +9,7 @@
 /* FIXED WIDTH: 1600px */
 body {
     width: 1600px;
-    margin: 0 auto; 
+    margin: 0 auto;
     background-color: white;
 }
 
@@ -131,7 +131,7 @@ body {
     background-color: white;
     padding: 30px 20px;
     border-radius: 10px;
-    box-shadow: 0px 5px 15px rgba(0,0,0,0.1);
+    box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.1);
     text-align: center;
 }
 
@@ -245,7 +245,8 @@ body {
 
 /* --- FOOTER --- */
 .footer {
-    background-color: #02101f; /* Dark Navy Blue */
+    background-color: #02101f;
+    /* Dark Navy Blue */
     color: white;
     padding: 60px 0 20px 0;
 }
@@ -268,12 +269,17 @@ body {
 
 /* This makes the icons look like round buttons */
 .social-icon {
-    width: 32px;           /* Fixed size */
+    width: 32px;
+    /* Fixed size */
     height: 32px;
-    background-color: white; /* White background */
-    border-radius: 50%;    /* Makes it a perfect circle */
-    padding: 8px;          /* Space inside the circle */
-    margin-left: 10px;     /* Space between buttons */
+    background-color: white;
+    /* White background */
+    border-radius: 50%;
+    /* Makes it a perfect circle */
+    padding: 8px;
+    /* Space inside the circle */
+    margin-left: 10px;
+    /* Space between buttons */
     cursor: pointer;
 }
 
@@ -282,4 +288,36 @@ body {
     font-size: 12px;
     color: #777;
     margin-top: 20px;
+}
+
+/* 1. Green Button Hover (Gets darker) */
+.green-button:hover {
+    background-color: #3b8e5e;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+/* 2. Outline Button Hover (Gets a light background) */
+.outline-button:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+/* 3. Social Icons Hover (Turn light grey) */
+.round-icon:hover {
+    background-color: #e0e0e0;
+    transition: 0.3s;
+}
+
+/* 4. Menu Links Hover (Turn green) */
+.menu-links a:hover {
+    color: #4da674;
+    transition: 0.3s;
+}
+
+/* 5. Cards Hover (Move up slightly) */
+.feature-card:hover {
+    transform: translateY(-5px);
+    transition: 0.3s;
 }
